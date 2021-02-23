@@ -1,0 +1,3 @@
+- [Watomatic on r/Signal](https://www.reddit.com/r/signal/comments/lj24ls/try_this_app_to_automate_convincing_your_friends/)
+- [Watomatic on  r/Telegram](https://www.reddit.com/r/Telegram/comments/llf2im/try_this_app_to_automate_convincing_your_friends/)
+- [Watomatic - automatische Antworten auf WhatsApp-Nachrichten](https://gnulinux.ch/watomatic-automatische-antworten-auf-whatsapp-nachrichten)
