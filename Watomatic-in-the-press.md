@@ -1,3 +1,4 @@
-- [Watomatic on r/Signal](https://www.reddit.com/r/signal/comments/lj24ls/try_this_app_to_automate_convincing_your_friends/)
-- [Watomatic on  r/Telegram](https://www.reddit.com/r/Telegram/comments/llf2im/try_this_app_to_automate_convincing_your_friends/)
-- [Watomatic - automatische Antworten auf WhatsApp-Nachrichten](https://gnulinux.ch/watomatic-automatische-antworten-auf-whatsapp-nachrichten)
+- 2021-02-27 **ghacks.net**: [Open Source Watomatic Android app sends automatic WhatsApp replies](https://www.ghacks.net/2021/02/27/open-source-watomatic-android-app-sends-automatic-whatsapp-replies/)
+- **r/Signal**: [Watomatic on r/Signal](https://www.reddit.com/r/signal/comments/lj24ls/try_this_app_to_automate_convincing_your_friends/)
+- **r/Telegram**: [Watomatic on  r/Telegram](https://www.reddit.com/r/Telegram/comments/llf2im/try_this_app_to_automate_convincing_your_friends/)
+- **GNU/Linux.ch** [Watomatic - automatische Antworten auf WhatsApp-Nachrichten](https://gnulinux.ch/watomatic-automatische-antworten-auf-whatsapp-nachrichten)
