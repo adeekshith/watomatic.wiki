@@ -2,18 +2,32 @@
 
 List of popular articles, discussions or social media mentions regarding Watomatic app (suggest to include if missed any):
 
+### Articles
+[//]: # (Articles published on popular sites with Alexa ranking at -lease < 100,000 and preferably <= 20k goes here)
+[//]: # (Alexa ranking can be checked with https://www.alexa.com/siteinfo/<domain-name>)
+
 |    date    |   URL                                    |  Language      |
 | ---------- | ---------------------------------------- | -------------- |
 | 2021-03-02 | [chip.de][2021-03-02-chip.de]            |  German        |
 | 2021-02-27 | [ghacks.net][2021-02-27-ghacks.net]      |  English       |
 | 2021-02-22 | [gnulinux.ch][2021-02-22-gnulinux.ch]    |  German        |
-| 2021-02-16 | [r/Telegram][2021-02-16-r/Telegram]      |  Engligh       |
-| 2021-02-13 | [r/Signal][2021-02-13-r/Signal]          |  English       |
+
+### Social media
+[//]: # (Popular social media mentions with at-least over 20 likes or equivalent can go here)
+
+|    date    |   URL                                    |  Language      | Stats       |
+| ---------- | ---------------------------------------- | -------------- | ----------- |
+| 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]        |  English       |             |
+| 2021-02-23 | [@IzzyOnDroid…][2021-02-23-IzzyOnDroid]  |  English       |             |
+| 2021-02-16 | [r/Telegram][2021-02-16-r/Telegram]      |  Engligh       |             |
+| 2021-02-13 | [r/Signal][2021-02-13-r/Signal]          |  English       |             |
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-03-04-@nixcraft]: https://twitter.com/nixcraft/status/1367547815073894404
 [2021-03-02-chip.de]: https://www.chip.de/news/Ausstieg-bei-WhatsApp-automatische-Antworten_183331084.html
 [2021-02-27-ghacks.net]: https://www.ghacks.net/2021/02/27/open-source-watomatic-android-app-sends-automatic-whatsapp-replies/
+[2021-02-23-IzzyOnDroid]: https://mastodon.technology/web/statuses/105781688043944357
 [2021-02-22-gnulinux.ch]: https://gnulinux.ch/watomatic-automatische-antworten-auf-whatsapp-nachrichten
 [2021-02-16-r/Telegram]: https://www.reddit.com/r/Telegram/comments/llf2im/try_this_app_to_automate_convincing_your_friends/
 [2021-02-13-r/Signal]: https://www.reddit.com/r/signal/comments/lj24ls/try_this_app_to_automate_convincing_your_friends/
