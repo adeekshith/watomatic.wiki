@@ -15,12 +15,12 @@ List of popular articles, discussions or social media mentions regarding Watomat
 ### Social media
 [//]: # (Popular social media mentions with at-least over 20 likes or equivalent can go here)
 
-|    date    |   URL                                    |  Language      | Stats       |
+|    date    |   URL                                    |  Language      | ❤️          |
 | ---------- | ---------------------------------------- | -------------- | ----------- |
-| 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]        |  English       |             |
-| 2021-02-23 | [@IzzyOnDroid…][2021-02-23-IzzyOnDroid]  |  English       |             |
-| 2021-02-16 | [r/Telegram][2021-02-16-r/Telegram]      |  Engligh       |             |
-| 2021-02-13 | [r/Signal][2021-02-13-r/Signal]          |  English       |             |
+| 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]        |  English       | 64          |
+| 2021-02-23 | [@IzzyOnDroid…][2021-02-23-IzzyOnDroid]  |  English       | 20          |
+| 2021-02-16 | [r/Telegram][2021-02-16-r/Telegram]      |  Engligh       | 131         |
+| 2021-02-13 | [r/Signal][2021-02-13-r/Signal]          |  English       | 293         |
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
