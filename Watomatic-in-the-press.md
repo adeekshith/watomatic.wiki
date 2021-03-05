@@ -6,11 +6,11 @@ List of popular articles, discussions or social media mentions regarding Watomat
 [//]: # (Articles published on popular sites with Alexa ranking at -lease < 100,000 and preferably <= 20k goes here)
 [//]: # (Alexa ranking can be checked with https://www.alexa.com/siteinfo/<domain-name>)
 
-|    date    |   URL                                    |  Language      |  Title                                           |
-| ---------- | ---------------------------------------- | -------------- | ------------------------------------------------ |
-| 2021-03-02 | [chip.de][2021-03-02-chip.de]            |  German        | Hilfe für den WhatsApp-Ausstieg: Clevere App…    | 
-| 2021-02-27 | [ghacks.net][2021-02-27-ghacks.net]      |  English       | Open source Watomatic Android app sends…         |
-| 2021-02-22 | [gnulinux.ch][2021-02-22-gnulinux.ch]    |  German        | Watomatic - automatische Antworten auf WhatsApp… |
+|    date    |   URL                                            |  Language      |
+| ---------- | ------------------------------------------------ | -------------- |
+| 2021-03-02 | [chip.de/news/Ausstieg…][2021-03-02-chip.de]     |  German        |
+| 2021-02-27 | [ghacks.net/2021/02/27…][2021-02-27-ghacks.net]  |  English       |
+| 2021-02-22 | [gnulinux.ch/watomatic…][2021-02-22-gnulinux.ch] |  German        |
 
 ### Social media
 [//]: # (Popular social media mentions with at-least over 20 likes or equivalent can go here)
