@@ -3,7 +3,7 @@
 List of popular articles, discussions or social media mentions regarding Watomatic app (suggest to include if missed any):
 
 ### Articles
-[//]: # (Articles published on popular sites with Alexa ranking at -lease < 100,000 and preferably <= 20k goes here)
+[//]: # (Articles published on popular sites with Alexa ranking at -least < 100,000 and preferably <= 20k goes here)
 [//]: # (Alexa ranking can be checked with https://www.alexa.com/siteinfo/<domain-name>)
 
 |    date    |   URL                                            |  Language      |
@@ -17,7 +17,7 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 |    date    |   URL                                         |  Language      | ❤️    |
 | ---------- | --------------------------------------------- | -------------- | ----- |
-| 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]             |  English       | 77    |
+| 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]             |  English       | 80    |
 | 2021-02-23 | [@IzzyOnDroid@masto…][2021-02-23-IzzyOnDroid] |  English       | 20    |
 | 2021-02-16 | [r/Telegram][2021-02-16-r/Telegram]           |  Engligh       | 131   |
 | 2021-02-13 | [r/Signal][2021-02-13-r/Signal]               |  English       | 293   |
