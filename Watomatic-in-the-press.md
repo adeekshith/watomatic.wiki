@@ -8,7 +8,8 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 |    date    |   URL                                            |  Language      |
 | ---------- | ------------------------------------------------ | -------------- |
-| 2021-03-05 | [heise.de/news/Watomat…][2021-03-05-heise.de]   |  German        |
+| 2021-03-13 | [news.itsfoss.com/wato…][2021-03-21-itsfoss]     |  English       |
+| 2021-03-05 | [heise.de/news/Watomat…][2021-03-05-heise.de]    |  German        |
 | 2021-03-02 | [chip.de/news/Ausstieg…][2021-03-02-chip.de]     |  German        |
 | 2021-02-27 | [ghacks.net/2021/02/27…][2021-02-27-ghacks.net]  |  English       |
 | 2021-02-22 | [gnulinux.ch/watomatic…][2021-02-22-gnulinux.ch] |  German        |
@@ -25,6 +26,7 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-03-21-itsfoss]: https://news.itsfoss.com/watomatic-auto-reply/
 [2021-03-05-heise.de]: https://www.heise.de/news/Watomatic-App-beantwortet-automatisch-WhatsApp-Anfragen-5073439.html
 [2021-03-04-@nixcraft]: https://twitter.com/nixcraft/status/1367547815073894404
 [2021-03-02-chip.de]: https://www.chip.de/news/Ausstieg-bei-WhatsApp-automatische-Antworten_183331084.html
