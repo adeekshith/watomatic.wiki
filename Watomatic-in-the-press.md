@@ -19,6 +19,7 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 |    date    |   URL                                         |  Language      | ❤️    |
 | ---------- | --------------------------------------------- | -------------- | ----- |
+| 2021-05-11 | [@session_app][2021-05-11-@session_app]       |  English       | 82    |
 | 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]             |  English       | 84    |
 | 2021-02-23 | [@IzzyOnDroid@mast…][2021-02-23-IzzyOnDroid]  |  English       | 20    |
 | 2021-02-16 | [r/Telegram][2021-02-16-r/Telegram]           |  Engligh       | 131   |
@@ -26,6 +27,7 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-05-11-@session_app]: https://twitter.com/session_app/status/1391987887164452866
 [2021-03-21-itsfoss]: https://news.itsfoss.com/watomatic-auto-reply/
 [2021-03-05-heise.de]: https://www.heise.de/news/Watomatic-App-beantwortet-automatisch-WhatsApp-Anfragen-5073439.html
 [2021-03-04-@nixcraft]: https://twitter.com/nixcraft/status/1367547815073894404
