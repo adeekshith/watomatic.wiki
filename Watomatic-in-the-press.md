@@ -8,7 +8,11 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 |    date    |   URL                                            |  Language      |
 | ---------- | ------------------------------------------------ | -------------- |
+| 2021-05-14 | [pplware.sapo.pt…][2021-05-14-pplware-sapo-pt]   |  Portuguese    |
+| 2021-05-13 | [youm7.com/story…][2021-05-13-youm7]             |  Arabic        |
 | 2021-05-13 | [xatakandroid.com…][2021-05-13-xatakandroid]     |  Spanish       |
+| 2021-05-12 | [webtekno.com/whatsapp…][2021-05-12-webtekno]    |  Turkish       |
+| 2021-05-12 | [adslzone.net/noticias…][2021-05-12-adslzone]    |  Spanish       |
 | 2021-05-12 | [thenextweb.com…][2021-05-12-thenextweb]         |  English       |
 | 2021-05-12 | [wwwhatsnew.com…][2021-05-12-wwwhatsnew]         |  Spanish       |
 | 2021-03-13 | [news.itsfoss.com/wato…][2021-03-21-itsfoss]     |  English       |
@@ -30,7 +34,11 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-05-14-pplware-sapo-pt]: https://pplware.sapo.pt/truques-dicas/dica-vai-abandonar-o-whatsapp-esta-app-ajuda-o-a-alertar-os-contactos/
+[2021-05-13-youm7]: https://www.youm7.com/story/2021/5/13/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%AF-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%89-%D8%A8%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D8%A9-%D9%82%D8%A8%D9%84/5318307
 [2021-05-13-xatakandroid]: https://www.xatakandroid.com/aplicaciones-android/abandona-whatsapp-esta-aplicacion-que-responde-automaticamente-diciendo-que-estas-telegram
+[2021-05-12-webtekno]: https://www.webtekno.com/whatsapp-kisi-listenize-hangi-mesajlasma-uygulamasina-gectiginizi-otomatik-olarak-bildiren-uygulama-watomatic-h109796.html
+[2021-05-12-adslzone]: https://www.adslzone.net/noticias/whatsapp/watomatic-dejar-usar-whatsapp-mensajes-automaticos/
 [2021-05-12-wwwhatsnew]: https://wwwhatsnew.com/2021/05/12/watomatic-para-responder-en-whatsapp-avisando-que-hemos-cambiado-a-telegram-automaticamente/
 [2021-05-12-thenextweb]: https://thenextweb.com/news/this-whatsapp-auto-responder-will-tell-your-contacts-youve-changed-messaging-services
 [2021-05-11-@session_app]: https://twitter.com/session_app/status/1391987887164452866
