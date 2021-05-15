@@ -3,11 +3,14 @@
 List of popular articles, discussions or social media mentions regarding Watomatic app (suggest to include if missed any):
 
 ### Articles
-[//]: # (Articles published on popular sites with Alexa ranking at -lease < 100,000 and preferably <= 20k goes here)
+[//]: # (Articles published on popular sites with Alexa ranking at -least < 100,000 and preferably <= 20k goes here)
 [//]: # (Alexa ranking can be checked with https://www.alexa.com/siteinfo/<domain-name>)
 
 |    date    |   URL                                            |  Language      |
 | ---------- | ------------------------------------------------ | -------------- |
+| 2021-05-13 | [xatakandroid.com…][2021-05-13-xatakandroid]     |  Spanish       |
+| 2021-05-12 | [thenextweb.com…][2021-05-12-thenextweb]         |  English       |
+| 2021-05-12 | [wwwhatsnew.com…][2021-05-12-wwwhatsnew]         |  Spanish       |
 | 2021-03-13 | [news.itsfoss.com/wato…][2021-03-21-itsfoss]     |  English       |
 | 2021-03-05 | [heise.de/news/Watomat…][2021-03-05-heise.de]    |  German        |
 | 2021-03-02 | [chip.de/news/Ausstieg…][2021-03-02-chip.de]     |  German        |
@@ -27,6 +30,9 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-05-13-xatakandroid]: https://www.xatakandroid.com/aplicaciones-android/abandona-whatsapp-esta-aplicacion-que-responde-automaticamente-diciendo-que-estas-telegram
+[2021-05-12-wwwhatsnew]: https://wwwhatsnew.com/2021/05/12/watomatic-para-responder-en-whatsapp-avisando-que-hemos-cambiado-a-telegram-automaticamente/
+[2021-05-12-thenextweb]: https://thenextweb.com/news/this-whatsapp-auto-responder-will-tell-your-contacts-youve-changed-messaging-services
 [2021-05-11-@session_app]: https://twitter.com/session_app/status/1391987887164452866
 [2021-03-21-itsfoss]: https://news.itsfoss.com/watomatic-auto-reply/
 [2021-03-05-heise.de]: https://www.heise.de/news/Watomatic-App-beantwortet-automatisch-WhatsApp-Anfragen-5073439.html
