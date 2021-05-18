@@ -8,6 +8,8 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 |    date    |   URL                                            |  Language      |
 | ---------- | ------------------------------------------------ | -------------- |
+| 2021-05-17 | [fossbytes.com/watomatic…][2021-05-17-fossbytes] |  English       |
+| 2021-05-15 | [stadt-bremerhav…][2021-05-15-stadt-bremerhaven] |  German        |
 | 2021-05-14 | [pplware.sapo.pt…][2021-05-14-pplware-sapo-pt]   |  Portuguese    |
 | 2021-05-13 | [América TV Watomatic… 📹][2021-05-13-america-tv] | Spanish       |
 | 2021-05-13 | [youm7.com/story…][2021-05-13-youm7]             |  Arabic        |
@@ -35,6 +37,8 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-05-17-fossbytes]: https://fossbytes.com/watomatic-automatic-reply-bot-whatsapp/
+[2021-05-15-stadt-bremerhaven]: https://stadt-bremerhaven.de/watomatic-kontakten-automatisiert-die-abkehr-von-whatsapp-verkuenden/
 [2021-05-14-pplware-sapo-pt]: https://pplware.sapo.pt/truques-dicas/dica-vai-abandonar-o-whatsapp-esta-app-ajuda-o-a-alertar-os-contactos/
 [2021-05-13-america-tv]: https://www.youtube.com/watch?v=w3tMxY2npmk
 [2021-05-13-youm7]: https://www.youm7.com/story/2021/5/13/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%AF-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%89-%D8%A8%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D8%A9-%D9%82%D8%A8%D9%84/5318307
