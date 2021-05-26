@@ -29,6 +29,7 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 |    date    |   URL                                         |  Language      | ❤️    |
 | ---------- | --------------------------------------------- | -------------- | ----- |
+| 2021-05-26 | [@doctorow][2021-05-26-@doctorow]             |  Engligh       | 181   |
 | 2021-05-11 | [@session_app][2021-05-11-@session_app]       |  English       | 82    |
 | 2021-03-04 | [@nixcraft][2021-03-04-@nixcraft]             |  English       | 84    |
 | 2021-02-23 | [@IzzyOnDroid@mast…][2021-02-23-IzzyOnDroid]  |  English       | 20    |
@@ -37,6 +38,7 @@ List of popular articles, discussions or social media mentions regarding Watomat
 
 
 [//]: # (Define urls below. Format: date-[domain | subreddit | socialmediaHandle])
+[2021-05-26-@doctorow]: https://twitter.com/doctorow/status/1396865373610287107
 [2021-05-17-fossbytes]: https://fossbytes.com/watomatic-automatic-reply-bot-whatsapp/
 [2021-05-15-stadt-bremerhaven]: https://stadt-bremerhaven.de/watomatic-kontakten-automatisiert-die-abkehr-von-whatsapp-verkuenden/
 [2021-05-14-pplware-sapo-pt]: https://pplware.sapo.pt/truques-dicas/dica-vai-abandonar-o-whatsapp-esta-app-ajuda-o-a-alertar-os-contactos/
